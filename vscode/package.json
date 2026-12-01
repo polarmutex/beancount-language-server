@@ -31,7 +31,7 @@
   },
   "packageManager": "pnpm@10.26.2",
   "dependencies": {
-    "vscode-languageclient": "^9.0.1"
+    "vscode-languageclient": "^11.0.1"
   },
   "prettier": {
     "semi": true,
